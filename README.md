@@ -11,6 +11,13 @@
 
 ---
 
+
+<p align="center">
+  <a href="https://github.com/smartworldarafath/AppleGadgetsBD/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/AppleGadgetsBD/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/AppleGadgetsBD/"><img src="https://hits.sh/github.com/smartworldarafath/AppleGadgetsBD.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/AppleGadgetsBD/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/AppleGadgetsBD?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 ## 📖 About The Project
 
 This project is an exact, **100% pixel-perfect (0% difference)** recreation of Bangladesh's premier premium tech retailer — **[Apple Gadgets BD](https://www.applegadgetsbd.com/)**. Every single aspect has been handcrafted with meticulous attention to detail: from true layout geometry and container constraints to typography scales, brand badges, official photography, 60fps physics animations, and authentic Bangladeshi eCommerce features.
